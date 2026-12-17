@@ -22,7 +22,8 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         const target = document.querySelector(this.getAttribute('href'));
         if (target) {
             const navbar = document.querySelector('.navbar');
-            const navOffset = navbar ? navbar.offsetHeight : 70;
+            // Bottom edge of the fixed navbar (includes the festive strip when it is shown)
+            const navOffset = navbar ? navbar.getBoundingClientRect().bottom : 70;
             const offsetTop = target.offsetTop - navOffset;
             window.scrollTo({
                 top: offsetTop,
