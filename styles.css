@@ -9,7 +9,11 @@
     --muted: #afbdd9;
     --line: rgba(255, 255, 255, 0.14);
     --accent: #ffb703;
+    --accent-rgb: 255, 183, 3;
+    --accent-deep: #ff9f1c;
+    --on-accent: #18100a;
     --accent-2: #00c2a8;
+    --accent-2-rgb: 0, 194, 168;
     --danger: #ff6f61;
     --ok: #1db954;
     --shadow-lg: 0 22px 55px rgba(3, 9, 22, 0.45);
@@ -34,8 +38,8 @@ body {
     font-family: 'Sora', sans-serif;
     color: var(--ink);
     background:
-        radial-gradient(circle at 10% -5%, rgba(255, 183, 3, 0.14), transparent 30%),
-        radial-gradient(circle at 92% 8%, rgba(0, 194, 168, 0.18), transparent 24%),
+        radial-gradient(circle at 10% -5%, rgba(var(--accent-rgb), 0.14), transparent 30%),
+        radial-gradient(circle at 92% 8%, rgba(var(--accent-2-rgb), 0.18), transparent 24%),
         linear-gradient(180deg, #040b16 0%, #06101e 45%, #08152a 100%);
     line-height: 1.65;
     overflow-x: hidden;
@@ -119,13 +123,13 @@ h3 {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, var(--accent) 0%, #ff9f1c 100%);
-    color: #18100a;
-    box-shadow: 0 10px 22px rgba(255, 183, 3, 0.3);
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-deep) 100%);
+    color: var(--on-accent);
+    box-shadow: 0 10px 22px rgba(var(--accent-rgb), 0.3);
 }
 
 .btn-primary:hover {
-    box-shadow: 0 15px 28px rgba(255, 183, 3, 0.42);
+    box-shadow: 0 15px 28px rgba(var(--accent-rgb), 0.42);
 }
 
 .btn-whatsapp {
@@ -299,7 +303,7 @@ section {
     aspect-ratio: 1;
     right: -8%;
     top: 14%;
-    border: 1px solid rgba(255, 183, 3, 0.32);
+    border: 1px solid rgba(var(--accent-rgb), 0.32);
 }
 
 .hero::after {
@@ -307,7 +311,7 @@ section {
     aspect-ratio: 1;
     left: -10%;
     bottom: 6%;
-    border: 1px solid rgba(0, 194, 168, 0.24);
+    border: 1px solid rgba(var(--accent-2-rgb), 0.24);
 }
 
 .hero-overlay {
@@ -315,7 +319,7 @@ section {
     inset: 0;
     background:
         linear-gradient(180deg, rgba(6, 16, 30, 0.25) 0%, rgba(6, 16, 30, 0.75) 100%),
-        radial-gradient(circle at 50% -20%, rgba(255, 183, 3, 0.16), transparent 50%);
+        radial-gradient(circle at 50% -20%, rgba(var(--accent-rgb), 0.16), transparent 50%);
 }
 
 .hero-content {
@@ -466,7 +470,7 @@ section {
     min-height: 320px;
     border-radius: var(--radius-xl);
     border: 1px solid var(--line);
-    background: linear-gradient(140deg, rgba(255, 183, 3, 0.18), rgba(0, 194, 168, 0.12) 52%, rgba(16, 35, 61, 0.95));
+    background: linear-gradient(140deg, rgba(var(--accent-rgb), 0.18), rgba(var(--accent-2-rgb), 0.12) 52%, rgba(16, 35, 61, 0.95));
     display: grid;
     place-items: center;
     text-align: center;
@@ -511,7 +515,7 @@ section {
 
 .mv-card:hover {
     transform: translateY(-5px);
-    border-color: rgba(255, 183, 3, 0.42);
+    border-color: rgba(var(--accent-rgb), 0.42);
 }
 
 .mv-card i {
@@ -539,7 +543,7 @@ section {
 
 .service-card:hover {
     transform: translateY(-6px);
-    border-color: rgba(255, 183, 3, 0.48);
+    border-color: rgba(var(--accent-rgb), 0.48);
 }
 
 .service-icon {
@@ -549,7 +553,7 @@ section {
     border-radius: 20px;
     display: grid;
     place-items: center;
-    background: linear-gradient(140deg, rgba(255, 183, 3, 0.22), rgba(0, 194, 168, 0.2));
+    background: linear-gradient(140deg, rgba(var(--accent-rgb), 0.22), rgba(var(--accent-2-rgb), 0.2));
     border: 1px solid rgba(255, 255, 255, 0.15);
 }
 
@@ -577,13 +581,13 @@ section {
 
 .product-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(0, 194, 168, 0.48);
+    border-color: rgba(var(--accent-2-rgb), 0.48);
 }
 
 .product-image {
     min-height: 128px;
     border-radius: var(--radius-md);
-    background: linear-gradient(145deg, rgba(255, 183, 3, 0.1), rgba(0, 194, 168, 0.08));
+    background: linear-gradient(145deg, rgba(var(--accent-rgb), 0.1), rgba(var(--accent-2-rgb), 0.08));
     border: 1px solid rgba(255, 255, 255, 0.12);
     display: grid;
     place-items: center;
@@ -625,14 +629,14 @@ section {
 
 .portfolio-item:hover {
     transform: translateY(-5px);
-    border-color: rgba(255, 183, 3, 0.42);
+    border-color: rgba(var(--accent-rgb), 0.42);
 }
 
 .portfolio-image {
     min-height: 180px;
     display: grid;
     place-items: center;
-    background: linear-gradient(130deg, rgba(255, 183, 3, 0.26), rgba(0, 194, 168, 0.15), rgba(16, 35, 61, 0.95));
+    background: linear-gradient(130deg, rgba(var(--accent-rgb), 0.26), rgba(var(--accent-2-rgb), 0.15), rgba(16, 35, 61, 0.95));
     border-bottom: 1px solid var(--line);
 }
 
@@ -670,11 +674,11 @@ section {
 
 .sale-card:hover {
     transform: translateY(-6px);
-    border-color: rgba(0, 194, 168, 0.45);
+    border-color: rgba(var(--accent-2-rgb), 0.45);
 }
 
 .sale-card.featured {
-    border-color: rgba(255, 183, 3, 0.48);
+    border-color: rgba(var(--accent-rgb), 0.48);
     background: linear-gradient(160deg, rgba(33, 52, 80, 0.96), rgba(17, 31, 54, 0.94));
 }
 
@@ -728,8 +732,8 @@ section {
 .sales-notice {
     margin-top: 26px;
     border-radius: var(--radius-md);
-    border: 1px solid rgba(255, 183, 3, 0.28);
-    background: rgba(255, 183, 3, 0.09);
+    border: 1px solid rgba(var(--accent-rgb), 0.28);
+    background: rgba(var(--accent-rgb), 0.09);
     padding: 16px 18px;
 }
 
@@ -783,7 +787,7 @@ section {
     display: grid;
     place-items: center;
     color: #fff7df;
-    background: linear-gradient(135deg, rgba(255, 183, 3, 0.26), rgba(0, 194, 168, 0.2));
+    background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.26), rgba(var(--accent-2-rgb), 0.2));
     border: 1px solid rgba(255, 255, 255, 0.16);
 }
 
@@ -822,8 +826,8 @@ section {
 
 .social-link:hover {
     transform: translateY(-3px);
-    background: rgba(255, 183, 3, 0.2);
-    border-color: rgba(255, 183, 3, 0.5);
+    background: rgba(var(--accent-rgb), 0.2);
+    border-color: rgba(var(--accent-rgb), 0.5);
 }
 
 .form-group {
@@ -861,8 +865,8 @@ section {
 .form-group select:focus,
 .form-group textarea:focus {
     outline: none;
-    border-color: rgba(255, 183, 3, 0.68);
-    box-shadow: 0 0 0 3px rgba(255, 183, 3, 0.16);
+    border-color: rgba(var(--accent-rgb), 0.68);
+    box-shadow: 0 0 0 3px rgba(var(--accent-rgb), 0.16);
 }
 
 .form-group textarea {
